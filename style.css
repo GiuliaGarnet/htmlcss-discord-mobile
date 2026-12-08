@@ -11,4 +11,133 @@
 body {
     max-width: 512px;
     margin: 0 auto;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #ffffff;
+    background-color: #16182c;
+    background-image: url("img/img/background.png");
+    background-size: cover;
+    background-position: top center;
+    background-repeat: no-repeat;
+}
+
+/* --- HEADER / HERO --- */
+.hero {
+    text-align: center;
+    padding-bottom: 32px;
+}
+
+.hero-banner {
+    width: 100%;
+    display: block;
+}
+
+.hero-content {
+    padding: 24px 20px 0;
+}
+
+.hero-content h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 16px;
+}
+
+.hero-content p {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #e0e3ff;
+    margin-bottom: 24px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 20px;
+    border-radius: 28px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.btn-light {
+    background-color: #ffffff;
+    color: #23272a;
+}
+
+.btn-dark {
+    background-color: #5865f2;
+    color: #ffffff;
+}
+
+/* --- MAIN / CARDS --- */
+main {
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+.card {
+    position: relative;
+    background: linear-gradient(135deg, rgba(88, 101, 242, 0.35), rgba(35, 39, 42, 0.7));
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 24px;
+    padding: 36px 20px 20px;
+}
+
+.card-deco {
+    position: absolute;
+    top: -28px;
+    right: 20px;
+    width: 64px;
+    height: auto;
+}
+
+.card-text h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 12px;
+}
+
+.card-text p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #dbdee1;
+}
+
+.card-media {
+    margin-top: 20px;
+}
+
+.card-media video,
+.card-media img {
+    width: 100%;
+    display: block;
+    border-radius: 16px;
+}
+
+/* --- FOOTER --- */
+footer {
+    text-align: center;
+    padding: 24px 20px 40px;
+}
+
+footer img {
+    width: 120px;
+    height: auto;
+    margin-bottom: 12px;
+}
+
+footer p {
+    font-size: 0.85rem;
+    color: #b5bac1;
 }
