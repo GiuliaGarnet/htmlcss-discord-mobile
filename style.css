@@ -1,13 +1,14 @@
-{
-        bord-sizing: border-box;
-        margin: 0;
-        padding: 0;
-    }
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
 
-    .debug {
-        border: 1px solid red;
-    }
+.debug {
+    border: 1px solid red;
+}
 
-    body {
-        width: 512px;
-    }
+body {
+    max-width: 512px;
+    margin: 0 auto;
+}
