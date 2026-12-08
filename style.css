@@ -1,0 +1,13 @@
+{
+        bord-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    .debug {
+        border: 1px solid red;
+    }
+
+    body {
+        width: 512px;
+    }
