@@ -11,7 +11,7 @@
 body {
     max-width: 512px;
     margin: 0 auto;
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-family: "DM Sans", sans-serif;
     color: #ffffff;
     background-color: #16182c;
     background-image: url("img/img/background.png");
@@ -50,13 +50,13 @@ body {
 }
 
 .hero-buttons {
-    display: flex;
-    flex-direction: column;
+    display: grid;
     gap: 12px;
 }
 
 .btn {
-    display: inline-flex;
+    display: inline-grid;
+    grid-auto-flow: column;
     align-items: center;
     justify-content: center;
     gap: 8px;
@@ -80,8 +80,7 @@ body {
 /* --- MAIN / CARDS --- */
 main {
     padding: 24px 16px;
-    display: flex;
-    flex-direction: column;
+    display: grid;
     gap: 48px;
 }
 
