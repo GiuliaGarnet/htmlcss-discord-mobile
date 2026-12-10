@@ -14,33 +14,30 @@ body {
     background-size: cover;
 }
 
-/* HEADER / HERO */
-.hero {
+/* HEADER */
+header {
     text-align: center;
     padding-bottom: 32px;
 }
 
-.hero-banner {
+header > img {
     width: 100%;
     display: block;
 }
 
-.hero-content {
+.header-body {
     padding: 24px 20px;
 }
 
-.hero-content h1 {
+.header-body h1 {
     font-size: 28px;
     margin-bottom: 16px;
 }
 
-.hero-content p {
+.header-body p {
     font-size: 16px;
     color: #e0e3ff;
-}
-
-.hero-buttons {
-    padding: 0 20px;
+    margin-bottom: 24px;
 }
 
 .btn {
@@ -82,22 +79,18 @@ main {
     width: 64px;
 }
 
-.card-text h2 {
+.card h2 {
     font-size: 22px;
     margin-bottom: 12px;
 }
 
-.card-text p {
+.card p {
     font-size: 15px;
     color: #dbdee1;
+    margin-bottom: 16px;
 }
 
-.card-media {
-    margin-top: 16px;
-}
-
-.card-media video,
-.card-media img {
+.card video {
     width: 100%;
     display: block;
     border-radius: 16px;
