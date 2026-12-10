@@ -7,66 +7,48 @@
 body {
     max-width: 512px;
     margin: 0 auto;
+    text-align: center;
     font-family: "DM Sans", sans-serif;
     color: white;
-    background-color: #16182c;
-    background-image: url("img/img/background.png");
-    background-size: cover;
+    background: #16182c url("img/img/background.png") center/cover;
 }
 
-/* HEADER */
-header {
-    text-align: center;
-    padding-bottom: 32px;
+h1, h2, p {
+    margin-bottom: 14px;
 }
 
-header > img {
+img, video {
     width: 100%;
     display: block;
+    border-radius: 16px;
 }
 
-.header-body {
+.header-body, main, footer {
     padding: 24px 20px;
-}
-
-.header-body h1 {
-    font-size: 28px;
-    margin-bottom: 16px;
-}
-
-.header-body p {
-    font-size: 16px;
-    color: #e0e3ff;
-    margin-bottom: 24px;
 }
 
 .btn {
     display: block;
-    padding: 14px 20px;
-    margin-bottom: 12px;
+    padding: 14px;
+    margin-top: 12px;
     border-radius: 25px;
     text-decoration: none;
     font-weight: bold;
 }
 
 .btn-light {
-    background-color: white;
+    background: white;
     color: #23272a;
 }
 
 .btn-dark {
-    background-color: #5865f2;
+    background: #5865f2;
     color: white;
-}
-
-/* MAIN / CARDS */
-main {
-    padding: 24px 16px;
 }
 
 .card {
     position: relative;
-    background-color: #2f3577;
+    background: #2f3577;
     border-radius: 20px;
     padding: 36px 20px 20px;
     margin-bottom: 48px;
@@ -79,35 +61,7 @@ main {
     width: 64px;
 }
 
-.card h2 {
-    font-size: 22px;
-    margin-bottom: 12px;
-}
-
-.card p {
-    font-size: 15px;
-    color: #dbdee1;
-    margin-bottom: 16px;
-}
-
-.card video {
-    width: 100%;
-    display: block;
-    border-radius: 16px;
-}
-
-/* FOOTER */
-footer {
-    text-align: center;
-    padding: 24px 20px;
-}
-
 footer img {
     width: 120px;
-    margin-bottom: 10px;
-}
-
-footer p {
-    font-size: 14px;
-    color: #b5bac1;
+    margin: 0 auto 10px;
 }
