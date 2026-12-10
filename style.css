@@ -4,23 +4,17 @@
     padding: 0;
 }
 
-.debug {
-    border: 1px solid red;
-}
-
 body {
     max-width: 512px;
     margin: 0 auto;
     font-family: "DM Sans", sans-serif;
-    color: #ffffff;
+    color: white;
     background-color: #16182c;
     background-image: url("img/img/background.png");
     background-size: cover;
-    background-position: top center;
-    background-repeat: no-repeat;
 }
 
-/* --- HEADER / HERO --- */
+/* HEADER / HERO */
 .hero {
     text-align: center;
     padding-bottom: 32px;
@@ -32,64 +26,53 @@ body {
 }
 
 .hero-content {
-    padding: 24px 20px 0;
+    padding: 24px 20px;
 }
 
 .hero-content h1 {
-    font-size: 2rem;
-    font-weight: 800;
-    line-height: 1.1;
+    font-size: 28px;
     margin-bottom: 16px;
 }
 
 .hero-content p {
-    font-size: 1rem;
-    line-height: 1.5;
+    font-size: 16px;
     color: #e0e3ff;
-    margin-bottom: 24px;
 }
 
 .hero-buttons {
-    display: grid;
-    gap: 12px;
+    padding: 0 20px;
 }
 
 .btn {
-    display: inline-grid;
-    grid-auto-flow: column;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
+    display: block;
     padding: 14px 20px;
-    border-radius: 28px;
+    margin-bottom: 12px;
+    border-radius: 25px;
     text-decoration: none;
-    font-weight: 600;
-    font-size: 1rem;
+    font-weight: bold;
 }
 
 .btn-light {
-    background-color: #ffffff;
+    background-color: white;
     color: #23272a;
 }
 
 .btn-dark {
     background-color: #5865f2;
-    color: #ffffff;
+    color: white;
 }
 
-/* --- MAIN / CARDS --- */
+/* MAIN / CARDS */
 main {
     padding: 24px 16px;
-    display: grid;
-    gap: 48px;
 }
 
 .card {
     position: relative;
-    background: linear-gradient(135deg, rgba(88, 101, 242, 0.35), rgba(35, 39, 42, 0.7));
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    border-radius: 24px;
+    background-color: #2f3577;
+    border-radius: 20px;
     padding: 36px 20px 20px;
+    margin-bottom: 48px;
 }
 
 .card-deco {
@@ -97,24 +80,20 @@ main {
     top: -28px;
     right: 20px;
     width: 64px;
-    height: auto;
 }
 
 .card-text h2 {
-    font-size: 1.5rem;
-    font-weight: 800;
-    line-height: 1.15;
+    font-size: 22px;
     margin-bottom: 12px;
 }
 
 .card-text p {
-    font-size: 0.95rem;
-    line-height: 1.5;
+    font-size: 15px;
     color: #dbdee1;
 }
 
 .card-media {
-    margin-top: 20px;
+    margin-top: 16px;
 }
 
 .card-media video,
@@ -124,19 +103,18 @@ main {
     border-radius: 16px;
 }
 
-/* --- FOOTER --- */
+/* FOOTER */
 footer {
     text-align: center;
-    padding: 24px 20px 40px;
+    padding: 24px 20px;
 }
 
 footer img {
     width: 120px;
-    height: auto;
-    margin-bottom: 12px;
+    margin-bottom: 10px;
 }
 
 footer p {
-    font-size: 0.85rem;
+    font-size: 14px;
     color: #b5bac1;
 }
