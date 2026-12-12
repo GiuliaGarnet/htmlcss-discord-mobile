@@ -5,31 +5,41 @@
 }
 
 body {
-    max-width: 512px;
-    margin: 0 auto;
     text-align: center;
     font-family: "DM Sans", sans-serif;
     color: white;
     background: #16182c url("img/img/background.png") center/cover;
 }
 
-h1, h2, p {
+h1,
+h2,
+p {
     margin-bottom: 14px;
 }
 
-img, video {
+img,
+video {
     width: 100%;
     display: block;
     border-radius: 16px;
 }
 
-.header-body, main, footer {
+.header-body,
+main,
+footer {
+    max-width: 512px;
+    margin: 0 auto;
     padding: 24px 20px;
+
+}
+
+header img {
+    border-radius: 0;
 }
 
 .btn {
     display: block;
-    padding: 14px;
+    padding: 30px;
     margin-top: 12px;
     border-radius: 25px;
     text-decoration: none;
@@ -57,8 +67,9 @@ img, video {
 .card-deco {
     position: absolute;
     top: -28px;
-    right: 20px;
+    left: 50%;
     width: 64px;
+    translate: -50%;
 }
 
 footer img {
